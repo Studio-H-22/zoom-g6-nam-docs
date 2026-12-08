@@ -1,6 +1,6 @@
 # Portable NAM A2 Lite DSP prototype
 
-The C99 kernel supports the specific 23-layer, three-channel A2 Lite topology described in the project notes. Its surrounding code implements model parsing, packed weights with CRC checking, streaming conversion between 44.1 kHz and 48 kHz, and host-side audio tests. The audio adapter sends the left input through the model and copies the modeled mono signal to both outputs. Bypass preserves the separate left and right channels. These files are a host reproduction kit. They do not form a G6 update.
+Build and test the C99 prototype on a computer. It supports the 23-layer, three-channel A2 Lite topology described in the project README, parses models, checks packed weights with a CRC, and converts between 44.1 kHz and 48 kHz.
 
 ## Reproduce the host render
 
@@ -24,4 +24,4 @@ cc -std=c99 -O2 -ffp-contract=off test_chain.c g6_chain.c a2_lite_c.c \
 ./test_chain
 ```
 
-The test compares the block implementation with a separate per-sample conversion path. It also checks guard values, the output frame count, invalid input handling and the existing state after a rejected configuration. The other test files exercise the loaders, converter coefficients and PCM block adapters. The Python module entry points describe their arguments with `--help`. [Third-party attribution](THIRD_PARTY_LICENSE.txt)
+The regression compares block output with a separate per-sample conversion path. It checks buffer guards, output frame count, invalid inputs and preservation of the active state after rejected configuration. Additional tests cover loaders, converter coefficients and PCM block adapters. The Python tools list their arguments with `--help`. [Third-party attribution](THIRD_PARTY_LICENSE.txt)
