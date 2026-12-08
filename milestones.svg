@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 155" role="img" aria-labelledby="title desc">
+  <title id="title">From desktop prototype to standalone NAM audio</title>
+  <desc id="desc">Desktop checks and a physical rollback passed. Controlled USB audio tests found clean diagnostic output and discontinuities in the full NAM build. Standalone NAM audio remains open.</desc>
+  <rect width="860" height="155" rx="8" fill="#e9eee3"/>
+  <path d="M104 59H750" stroke="#77877e" stroke-width="2" stroke-dasharray="5 5"/>
+  <g fill="#f7f7f0" stroke="#175e4e" stroke-width="2.5">
+    <circle cx="110" cy="59" r="10" fill="#175e4e"/>
+    <circle cx="324" cy="59" r="10" fill="#bd7e36"/><circle cx="538" cy="59" r="10"/><circle cx="752" cy="59" r="10"/>
+  </g>
+  <g fill="#1d2825" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">
+    <text x="110" y="103">Host prototype</text><text x="324" y="103">SD update</text>
+    <text x="538" y="103">Controlled test</text><text x="752" y="103">Live NAM audio</text>
+  </g>
+  <g fill="#39554a" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+    <text x="110" y="128">Checked offline</text><text x="324" y="128">Rollback audio verified</text>
+    <text x="538" y="128">NAM fault reproduced</text><text x="752" y="128">Open</text>
+  </g>
+</svg>

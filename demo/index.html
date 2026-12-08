@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G6 NAM · Signal chain</title>
+<link rel="stylesheet" href="surface.css">
+<script src="surface.js" defer></script>
+</head>
+<body>
+<main class="surface" aria-label="G6 NAM controls">
+  <header class="bar">
+    <div class="wordmark"><strong>G6</strong><span>NAM</span></div>
+    <button class="preset" id="preset" aria-label="Select preset"><span id="preset-index">01</span><strong id="preset-name">A2 test</strong><span aria-hidden="true">▾</span></button>
+    <span class="mode">Simulator</span>
+  </header>
+  <div class="signal" aria-label="Signal chain">
+    <button class="node" data-panel="input" aria-pressed="false">
+      <span class="icon input" aria-hidden="true"></span><strong>In</strong><small id="input-level">0 dB</small>
+    </button>
+    <button class="node amp" data-panel="nam" aria-pressed="true">
+      <span class="icon amp-icon" aria-hidden="true"><i></i></span><strong>NAM</strong><small id="amp-state">Active</small>
+    </button>
+    <button class="node cab" data-panel="cab" aria-pressed="false">
+      <span class="icon cab-icon" aria-hidden="true"></span><strong>Cab</strong><small>Planned</small>
+    </button>
+    <button class="node" data-panel="output" aria-pressed="false">
+      <span class="icon output" aria-hidden="true"></span><strong>Out</strong><small id="output-level">0 dB</small>
+    </button>
+  </div>
+  <section class="detail" id="detail" aria-label="Selected block"></section>
+  <section class="chooser" id="chooser" aria-label="Selection" hidden></section>
+</main>
+</body>
+</html>
