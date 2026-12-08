@@ -6,6 +6,8 @@ The goal is to run a Neural Amp Modeler (NAM) A2 Lite capture on the Zoom G6 DSP
 
 This independent project has no affiliation with Zoom Corporation. It documents evidence for developers working on NAM and embedded audio.
 
+The repository includes the portable C DSP, model tools, host regression tests, and measured USB audio summaries. The host prototype runs without a pedal. [Build and test the DSP prototype](dsp/README.md) · [Read the evidence notes](evidence/README.md)
+
 ## Start here
 
 ![Milestones for the host prototype, experimental SD update, controlled audio test and standalone NAM audio](milestones.svg)

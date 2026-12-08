@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-01",
+  "device_count": 1,
+  "evidence_type": "physical USB PCM capture and preset readback",
+  "sample_rate_hz": 44100,
+  "capture_seconds": 18.5,
+  "stimulus": "G6ST6701.WAV",
+  "stimulus_sha256": "75a6acadb7f39a0bb64133b55ebbda2710e4c4e64de99d62beed3275cee67d68",
+  "large_adjacent_sample_jump_threshold": 0.25,
+  "records": [
+    {
+      "condition": "dry_active",
+      "system": "67.4",
+      "preset_state": "active",
+      "instrument_verdict": "pass",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0003693054575944211,
+          "aligned_loop_correlations": [
+            0.9998155772660502,
+            0.999815610231537
+          ],
+          "gain_ratios": [
+            0.5000023006240238,
+            0.500000432123271
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0003694185763022297,
+          "aligned_loop_correlations": [
+            0.999815531603208,
+            0.9998154632435421
+          ],
+          "gain_ratios": [
+            0.5000009741605538,
+            0.5000007494035533
+          ]
+        }
+      }
+    },
+    {
+      "condition": "dry_bypass",
+      "system": "67.4",
+      "preset_state": "bypass",
+      "instrument_verdict": "pass",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.000738068236429157,
+          "aligned_loop_correlations": [
+            0.9998158605595646,
+            0.9998158464456922
+          ],
+          "gain_ratios": [
+            1.000002722929518,
+            1.0000001241214713
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0007382051408872892,
+          "aligned_loop_correlations": [
+            0.9998157787177346,
+            0.9998157808595883
+          ],
+          "gain_ratios": [
+            1.0000014644067972,
+            1.0000005716053109
+          ]
+        }
+      }
+    },
+    {
+      "condition": "conversion_active",
+      "system": "67.5",
+      "preset_state": "active",
+      "instrument_verdict": "pass",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0007384705927503723,
+          "aligned_loop_correlations": [
+            0.9998156469832262,
+            0.9998157311149377
+          ],
+          "gain_ratios": [
+            1.0002553290804754,
+            1.00025577952883
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0007384113350924574,
+          "aligned_loop_correlations": [
+            0.9998156769416443,
+            0.9998157261183267
+          ],
+          "gain_ratios": [
+            1.0002563682358474,
+            1.000256578952515
+          ]
+        }
+      }
+    },
+    {
+      "condition": "conversion_bypass",
+      "system": "67.5",
+      "preset_state": "bypass",
+      "instrument_verdict": "pass",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0007380340657075079,
+          "aligned_loop_correlations": [
+            0.9998159163108098,
+            0.9998158634181865
+          ],
+          "gain_ratios": [
+            0.9999992932758123,
+            0.9999999197635224
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.0007381598799953013,
+          "aligned_loop_correlations": [
+            0.9998158181005256,
+            0.9998158003018905
+          ],
+          "gain_ratios": [
+            0.999999617423127,
+            0.9999987482260714
+          ]
+        }
+      }
+    },
+    {
+      "condition": "rollback_dry_active",
+      "system": "67.4",
+      "preset_state": "active",
+      "instrument_verdict": "pass",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.00036931938124955884,
+          "aligned_loop_correlations": [
+            0.9998155950854585,
+            0.9998155617638856
+          ],
+          "gain_ratios": [
+            0.5000004211972959,
+            0.5000001344323848
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 0,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.00036935396813534994,
+          "aligned_loop_correlations": [
+            0.9998155267627147,
+            0.9998155557313931
+          ],
+          "gain_ratios": [
+            0.49999938616263956,
+            0.5000011041346157
+          ]
+        }
+      }
+    },
+    {
+      "condition": "nam_active",
+      "system": "67.6",
+      "preset_state": "active",
+      "instrument_verdict": "fail",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 2268,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.15944844632623748,
+          "aligned_loop_correlations": [
+            0.06269242655482511,
+            0.02531865480691224
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 2268,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.1594484678646853,
+          "aligned_loop_correlations": [
+            0.0626921614661813,
+            0.025318338795534908
+          ]
+        }
+      }
+    },
+    {
+      "condition": "nam_bypass",
+      "system": "67.6",
+      "preset_state": "bypass",
+      "instrument_verdict": "fail",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 72,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.038746235319762325,
+          "aligned_loop_correlations": [
+            0.2602307549775254,
+            0.09074879324444467
+          ]
+        },
+        "right": {
+          "complete_loops": 2,
+          "jumps": 72,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.03874623322908464,
+          "aligned_loop_correlations": [
+            0.2602289733098733,
+            0.09075013618753504
+          ]
+        }
+      },
+      "strongest_envelope_repeat_seconds": 6.1218820861678
+    },
+    {
+      "condition": "nam_removed",
+      "system": "67.6",
+      "preset_state": "empty",
+      "instrument_verdict": "fail",
+      "channels": {
+        "left": {
+          "complete_loops": 2,
+          "jumps": 79,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.03880060804209302,
+          "aligned_loop_correlations": [
+            0.26195679251064075,
+            0.08956419251242102
+          ]
+        },
+        "right": {
+          "complete_loops": 3,
+          "jumps": 79,
+          "rail_frames": 0,
+          "worst_residual_rms": 0.038848239014215094,
+          "aligned_loop_correlations": [
+            0.2619562579286405,
+            0.08956420973295157,
+            -0.005962479176651996
+          ]
+        }
+      },
+      "strongest_envelope_repeat_seconds": 6.121859410430839
+    }
+  ]
+}
